@@ -1,0 +1,29 @@
+        # JPA Hibernate SQL Connect: Library Management System
+
+        Java 21 project for **Library Management System**. The implementation uses small, testable classes and validates inputs at the boundary. Spring applications use the Spring Boot 4.2.0 Maven parent and the official MVC, JPA, or Security starters where the task requires them.
+
+        ## Prerequisites
+
+        - JDK 21 or newer
+        - Apache Maven 3.6.3 or newer
+
+        ## Run and test
+
+        ```sh
+        mvn test
+mvn spring-boot:run
+        ```
+
+        `mvn test` runs the automated checks. `./run.sh` is available for tasks that include the production one-command launcher.
+
+        ## Design notes
+
+        The project keeps the business rules in plain Java classes so they are easy to test. Collections use explicit ordering and input checks. Spring endpoints use request validation and narrow route permissions. Data stays local; no external account or database credentials are included.
+
+## Error handling and logs
+
+Invalid input is rejected with a clear exception or HTTP response. `TaskLogger` catches and logs unexpected runtime failures for batch operations.
+
+## Configuration
+
+`src/main/resources/task.properties` holds the task context and target scale. `TASK_TARGET_RECORDS` can override the benchmark target without editing source.
