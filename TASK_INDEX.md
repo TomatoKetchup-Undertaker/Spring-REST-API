@@ -31,3 +31,4 @@
 - [JAVA DEVELOPMENT — Day 15 Task 2: Global Error Handlers: E-commerce Product Catalogue](tasks/java-development/day-15-task-02-global-error-handlers-e-commerce-product-catalogue/README.md)
 - [JAVA DEVELOPMENT — Day 16 Task 1: JUnit Test Suites Mockito: E-commerce Product Catalogue](tasks/java-development/day-16-task-01-junit-test-suites-mockito-e-commerce-product-catalogue/README.md)
 - [JAVA DEVELOPMENT — Day 16 Task 2: Spring Security Auth JWT: E-commerce Product Catalogue](tasks/java-development/day-16-task-02-spring-security-auth-jwt-e-commerce-product-catalogue/README.md)
+- [JAVA DEVELOPMENT — Day 17 Task 1: JDK Tooling Setup: Food Delivery Tracker](tasks/java-development/day-17-task-01-jdk-tooling-setup-food-delivery-tracker/README.md)
