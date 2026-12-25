@@ -23,3 +23,4 @@
 - [JAVA DEVELOPMENT — Day 11 Task 2: Global Error Handlers: Hospital Appointment Booking](tasks/java-development/day-11-task-02-global-error-handlers-hospital-appointment-booking/README.md)
 - [JAVA DEVELOPMENT — Day 12 Task 1: JUnit Test Suites Mockito: Hospital Appointment Booking](tasks/java-development/day-12-task-01-junit-test-suites-mockito-hospital-appointment-booking/README.md)
 - [JAVA DEVELOPMENT — Day 12 Task 2: Spring Security Auth JWT: Hospital Appointment Booking](tasks/java-development/day-12-task-02-spring-security-auth-jwt-hospital-appointment-booking/README.md)
+- [JAVA DEVELOPMENT — Day 13 Task 1: JDK Tooling Setup: E-commerce Product Catalogue](tasks/java-development/day-13-task-01-jdk-tooling-setup-e-commerce-product-catalogue/README.md)
