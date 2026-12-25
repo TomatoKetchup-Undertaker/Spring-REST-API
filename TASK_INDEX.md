@@ -34,3 +34,4 @@
 - [JAVA DEVELOPMENT — Day 17 Task 1: JDK Tooling Setup: Food Delivery Tracker](tasks/java-development/day-17-task-01-jdk-tooling-setup-food-delivery-tracker/README.md)
 - [JAVA DEVELOPMENT — Day 17 Task 2: OOP Business Hierarchy: Food Delivery Tracker](tasks/java-development/day-17-task-02-oop-business-hierarchy-food-delivery-tracker/README.md)
 - [JAVA DEVELOPMENT — Day 18 Task 1: Collections Framework API: Food Delivery Tracker](tasks/java-development/day-18-task-01-collections-framework-api-food-delivery-tracker/README.md)
+- [JAVA DEVELOPMENT — Day 18 Task 2: Spring Boot Web REST API: Food Delivery Tracker](tasks/java-development/day-18-task-02-spring-boot-web-rest-api-food-delivery-tracker/README.md)
