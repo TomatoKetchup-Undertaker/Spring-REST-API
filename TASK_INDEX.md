@@ -21,3 +21,4 @@
 - [JAVA DEVELOPMENT — Day 10 Task 2: Spring Boot Web REST API: Hospital Appointment Booking](tasks/java-development/day-10-task-02-spring-boot-web-rest-api-hospital-appointment-booking/README.md)
 - [JAVA DEVELOPMENT — Day 11 Task 1: JPA Hibernate SQL Connect: Hospital Appointment Booking](tasks/java-development/day-11-task-01-jpa-hibernate-sql-connect-hospital-appointment-booking/README.md)
 - [JAVA DEVELOPMENT — Day 11 Task 2: Global Error Handlers: Hospital Appointment Booking](tasks/java-development/day-11-task-02-global-error-handlers-hospital-appointment-booking/README.md)
+- [JAVA DEVELOPMENT — Day 12 Task 1: JUnit Test Suites Mockito: Hospital Appointment Booking](tasks/java-development/day-12-task-01-junit-test-suites-mockito-hospital-appointment-booking/README.md)
