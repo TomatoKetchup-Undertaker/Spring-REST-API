@@ -12,3 +12,4 @@
 - [JAVA DEVELOPMENT — Day 6 Task 1: Collections Framework API: Library Management System](tasks/java-development/day-06-task-01-collections-framework-api-library-management-system/README.md)
 - [JAVA DEVELOPMENT — Day 6 Task 2: Spring Boot Web REST API: Library Management System](tasks/java-development/day-06-task-02-spring-boot-web-rest-api-library-management-system/README.md)
 - [JAVA DEVELOPMENT — Day 7 Task 1: JPA Hibernate SQL Connect: Library Management System](tasks/java-development/day-07-task-01-jpa-hibernate-sql-connect-library-management-system/README.md)
+- [JAVA DEVELOPMENT — Day 7 Task 2: Global Error Handlers: Library Management System](tasks/java-development/day-07-task-02-global-error-handlers-library-management-system/README.md)
