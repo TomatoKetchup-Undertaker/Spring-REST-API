@@ -41,3 +41,4 @@
 - [JAVA DEVELOPMENT — Day 20 Task 2: Spring Security Auth JWT: Food Delivery Tracker](tasks/java-development/day-20-task-02-spring-security-auth-jwt-food-delivery-tracker/README.md)
 - [JAVA DEVELOPMENT — Day 21 Task 1: JDK Tooling Setup: Student Attendance Portal](tasks/java-development/day-21-task-01-jdk-tooling-setup-student-attendance-portal/README.md)
 - [JAVA DEVELOPMENT — Day 21 Task 2: OOP Business Hierarchy: Student Attendance Portal](tasks/java-development/day-21-task-02-oop-business-hierarchy-student-attendance-portal/README.md)
+- [JAVA DEVELOPMENT — Day 22 Task 1: Collections Framework API: Student Attendance Portal](tasks/java-development/day-22-task-01-collections-framework-api-student-attendance-portal/README.md)
