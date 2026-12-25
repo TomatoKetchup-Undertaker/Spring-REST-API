@@ -36,3 +36,4 @@
 - [JAVA DEVELOPMENT — Day 18 Task 1: Collections Framework API: Food Delivery Tracker](tasks/java-development/day-18-task-01-collections-framework-api-food-delivery-tracker/README.md)
 - [JAVA DEVELOPMENT — Day 18 Task 2: Spring Boot Web REST API: Food Delivery Tracker](tasks/java-development/day-18-task-02-spring-boot-web-rest-api-food-delivery-tracker/README.md)
 - [JAVA DEVELOPMENT — Day 19 Task 1: JPA Hibernate SQL Connect: Food Delivery Tracker](tasks/java-development/day-19-task-01-jpa-hibernate-sql-connect-food-delivery-tracker/README.md)
+- [JAVA DEVELOPMENT — Day 19 Task 2: Global Error Handlers: Food Delivery Tracker](tasks/java-development/day-19-task-02-global-error-handlers-food-delivery-tracker/README.md)
