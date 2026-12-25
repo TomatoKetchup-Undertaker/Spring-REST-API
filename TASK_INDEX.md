@@ -18,3 +18,4 @@
 - [JAVA DEVELOPMENT — Day 9 Task 1: JDK Tooling Setup: Hospital Appointment Booking](tasks/java-development/day-09-task-01-jdk-tooling-setup-hospital-appointment-booking/README.md)
 - [JAVA DEVELOPMENT — Day 9 Task 2: OOP Business Hierarchy: Hospital Appointment Booking](tasks/java-development/day-09-task-02-oop-business-hierarchy-hospital-appointment-booking/README.md)
 - [JAVA DEVELOPMENT — Day 10 Task 1: Collections Framework API: Hospital Appointment Booking](tasks/java-development/day-10-task-01-collections-framework-api-hospital-appointment-booking/README.md)
+- [JAVA DEVELOPMENT — Day 10 Task 2: Spring Boot Web REST API: Hospital Appointment Booking](tasks/java-development/day-10-task-02-spring-boot-web-rest-api-hospital-appointment-booking/README.md)
