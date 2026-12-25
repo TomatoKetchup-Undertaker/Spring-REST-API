@@ -27,3 +27,4 @@
 - [JAVA DEVELOPMENT — Day 13 Task 2: OOP Business Hierarchy: E-commerce Product Catalogue](tasks/java-development/day-13-task-02-oop-business-hierarchy-e-commerce-product-catalogue/README.md)
 - [JAVA DEVELOPMENT — Day 14 Task 1: Collections Framework API: E-commerce Product Catalogue](tasks/java-development/day-14-task-01-collections-framework-api-e-commerce-product-catalogue/README.md)
 - [JAVA DEVELOPMENT — Day 14 Task 2: Spring Boot Web REST API: E-commerce Product Catalogue](tasks/java-development/day-14-task-02-spring-boot-web-rest-api-e-commerce-product-catalogue/README.md)
+- [JAVA DEVELOPMENT — Day 15 Task 1: JPA Hibernate SQL Connect: E-commerce Product Catalogue](tasks/java-development/day-15-task-01-jpa-hibernate-sql-connect-e-commerce-product-catalogue/README.md)
