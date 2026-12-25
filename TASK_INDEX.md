@@ -4,3 +4,4 @@
 - [JAVA DEVELOPMENT — Day 2 Task 1: Collections Framework API](tasks/java-development/day-02-task-01-collections-framework-api/README.md)
 - [JAVA DEVELOPMENT — Day 2 Task 2: Spring Boot Web REST API](tasks/java-development/day-02-task-02-spring-boot-web-rest-api/README.md)
 - [JAVA DEVELOPMENT — Day 3 Task 1: JPA Hibernate SQL Connect](tasks/java-development/day-03-task-01-jpa-hibernate-sql-connect/README.md)
+- [JAVA DEVELOPMENT — Day 3 Task 2: Global Error Handlers](tasks/java-development/day-03-task-02-global-error-handlers/README.md)
