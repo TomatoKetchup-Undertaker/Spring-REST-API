@@ -15,3 +15,4 @@
 - [JAVA DEVELOPMENT — Day 7 Task 2: Global Error Handlers: Library Management System](tasks/java-development/day-07-task-02-global-error-handlers-library-management-system/README.md)
 - [JAVA DEVELOPMENT — Day 8 Task 1: JUnit Test Suites Mockito: Library Management System](tasks/java-development/day-08-task-01-junit-test-suites-mockito-library-management-system/README.md)
 - [JAVA DEVELOPMENT — Day 8 Task 2: Spring Security Auth JWT: Library Management System](tasks/java-development/day-08-task-02-spring-security-auth-jwt-library-management-system/README.md)
+- [JAVA DEVELOPMENT — Day 9 Task 1: JDK Tooling Setup: Hospital Appointment Booking](tasks/java-development/day-09-task-01-jdk-tooling-setup-hospital-appointment-booking/README.md)
