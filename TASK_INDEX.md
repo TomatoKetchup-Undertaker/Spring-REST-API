@@ -8,3 +8,4 @@
 - [JAVA DEVELOPMENT — Day 5 Task 1: JDK Tooling Setup: Library Management System](tasks/java-development/day-05-task-01-jdk-tooling-setup-library-management-system/README.md)
 - [JAVA DEVELOPMENT — Day 5 Task 2: OOP Business Hierarchy: Library Management System](tasks/java-development/day-05-task-02-oop-business-hierarchy-library-management-system/README.md)
 - [JAVA DEVELOPMENT — Day 4 Task 1: JUnit Test Suites Mockito](tasks/java-development/day-04-task-01-junit-test-suites-mockito/README.md)
+- [JAVA DEVELOPMENT — Day 4 Task 2: Spring Security Auth JWT](tasks/java-development/day-04-task-02-spring-security-auth-jwt/README.md)
