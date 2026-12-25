@@ -44,3 +44,4 @@
 - [JAVA DEVELOPMENT — Day 22 Task 1: Collections Framework API: Student Attendance Portal](tasks/java-development/day-22-task-01-collections-framework-api-student-attendance-portal/README.md)
 - [JAVA DEVELOPMENT — Day 22 Task 2: Spring Boot Web REST API: Student Attendance Portal](tasks/java-development/day-22-task-02-spring-boot-web-rest-api-student-attendance-portal/README.md)
 - [JAVA DEVELOPMENT — Day 23 Task 1: JPA Hibernate SQL Connect: Student Attendance Portal](tasks/java-development/day-23-task-01-jpa-hibernate-sql-connect-student-attendance-portal/README.md)
+- [JAVA DEVELOPMENT — Day 23 Task 2: Global Error Handlers: Student Attendance Portal](tasks/java-development/day-23-task-02-global-error-handlers-student-attendance-portal/README.md)
