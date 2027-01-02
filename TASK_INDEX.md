@@ -55,3 +55,4 @@
 - [JAVA DEVELOPMENT — Day 27 Task 2: Global Error Handlers: Personal Finance Tracker](tasks/java-development/day-27-task-02-global-error-handlers-personal-finance-tracker/README.md)
 - [JAVA DEVELOPMENT — Day 29 Task 1: JDK Tooling Setup: Job Board Platform](tasks/java-development/day-29-task-01-jdk-tooling-setup-job-board-platform/README.md)
 - [JAVA DEVELOPMENT — Day 28 Task 2: Spring Security Auth JWT: Personal Finance Tracker](tasks/java-development/day-28-task-02-spring-security-auth-jwt-personal-finance-tracker/README.md)
+- [JAVA DEVELOPMENT — Day 28 Task 1: JUnit Test Suites Mockito: Personal Finance Tracker](tasks/java-development/day-28-task-01-junit-test-suites-mockito-personal-finance-tracker/README.md)
