@@ -57,3 +57,4 @@
 - [JAVA DEVELOPMENT — Day 28 Task 2: Spring Security Auth JWT: Personal Finance Tracker](tasks/java-development/day-28-task-02-spring-security-auth-jwt-personal-finance-tracker/README.md)
 - [JAVA DEVELOPMENT — Day 28 Task 1: JUnit Test Suites Mockito: Personal Finance Tracker](tasks/java-development/day-28-task-01-junit-test-suites-mockito-personal-finance-tracker/README.md)
 - [JAVA DEVELOPMENT — Day 30 Task 1: Collections Framework API: Job Board Platform](tasks/java-development/day-30-task-01-collections-framework-api-job-board-platform/README.md)
+- [JAVA DEVELOPMENT — Day 29 Task 2: OOP Business Hierarchy: Job Board Platform](tasks/java-development/day-29-task-02-oop-business-hierarchy-job-board-platform/README.md)
