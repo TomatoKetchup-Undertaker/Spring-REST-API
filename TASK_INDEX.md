@@ -52,3 +52,4 @@
 - [JAVA DEVELOPMENT — Day 26 Task 1: Collections Framework API: Personal Finance Tracker](tasks/java-development/day-26-task-01-collections-framework-api-personal-finance-tracker/README.md)
 - [JAVA DEVELOPMENT — Day 26 Task 2: Spring Boot Web REST API: Personal Finance Tracker](tasks/java-development/day-26-task-02-spring-boot-web-rest-api-personal-finance-tracker/README.md)
 - [JAVA DEVELOPMENT — Day 27 Task 1: JPA Hibernate SQL Connect: Personal Finance Tracker](tasks/java-development/day-27-task-01-jpa-hibernate-sql-connect-personal-finance-tracker/README.md)
+- [JAVA DEVELOPMENT — Day 27 Task 2: Global Error Handlers: Personal Finance Tracker](tasks/java-development/day-27-task-02-global-error-handlers-personal-finance-tracker/README.md)
