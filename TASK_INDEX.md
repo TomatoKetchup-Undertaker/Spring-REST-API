@@ -48,3 +48,4 @@
 - [JAVA DEVELOPMENT — Day 24 Task 2: Spring Security Auth JWT: Student Attendance Portal](tasks/java-development/day-24-task-02-spring-security-auth-jwt-student-attendance-portal/README.md)
 - [JAVA DEVELOPMENT — Day 24 Task 1: JUnit Test Suites Mockito: Student Attendance Portal](tasks/java-development/day-24-task-01-junit-test-suites-mockito-student-attendance-portal/README.md)
 - [JAVA DEVELOPMENT — Day 25 Task 2: OOP Business Hierarchy: Personal Finance Tracker](tasks/java-development/day-25-task-02-oop-business-hierarchy-personal-finance-tracker/README.md)
+- [JAVA DEVELOPMENT — Day 25 Task 1: JDK Tooling Setup: Personal Finance Tracker](tasks/java-development/day-25-task-01-jdk-tooling-setup-personal-finance-tracker/README.md)
