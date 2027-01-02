@@ -60,3 +60,4 @@
 - [JAVA DEVELOPMENT — Day 29 Task 2: OOP Business Hierarchy: Job Board Platform](tasks/java-development/day-29-task-02-oop-business-hierarchy-job-board-platform/README.md)
 - [JAVA DEVELOPMENT — Day 30 Task 2: Spring Boot Web REST API: Job Board Platform](tasks/java-development/day-30-task-02-spring-boot-web-rest-api-job-board-platform/README.md)
 - [JAVA DEVELOPMENT — Day 31 Task 1: JPA Hibernate SQL Connect: Job Board Platform](tasks/java-development/day-31-task-01-jpa-hibernate-sql-connect-job-board-platform/README.md)
+- [JAVA DEVELOPMENT — Day 31 Task 2: Global Error Handlers: Job Board Platform](tasks/java-development/day-31-task-02-global-error-handlers-job-board-platform/README.md)
